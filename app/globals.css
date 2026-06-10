@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #1a1a1a;
+  --color-muted: #6b6b6b;
+  --color-faint: #9a9a9a;
+  --color-rule: #e2e0db;
+  --color-paper: #fbfaf7;
+  --color-link: #1a4d8f;
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+}
+
+a {
+  text-underline-offset: 3px;
+}
